@@ -1,5 +1,11 @@
 Welcome to the UE4_Udemy_tom_muliplayer_tut wiki!
-Welcome to the ue5_FPS_Multiplayer_demo wiki!
+
+
+Flow
+===============
+
+(Server)    (Only Server)          (Server and Client)                  (Only Client)
+Endzone ----> GameMode ---------------> GameState --------------------> PlayerController
 
 
 //////////////////////////////////////////////////////////////////// PlayerController.h
