@@ -4,9 +4,7 @@ Welcome to the UE4_Udemy_tom_muliplayer_tut wiki!
 Flow
 ===============
 
-(Server)    (Only Server)          (Server and Client)                  (Only Client)
-
-Endzone ----> GameMode ---------------> GameState --------------------> PlayerController
+<img width="1695" height="1271" alt="image" src="https://github.com/user-attachments/assets/13939283-894f-472b-85bc-4315341c6da0" />
 
 
 //////////////////////////////////////////////////////////////////// PlayerController.h
