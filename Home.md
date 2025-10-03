@@ -7,8 +7,8 @@ Flow
 <img width="1695" height="1271" alt="image" src="https://github.com/user-attachments/assets/13939283-894f-472b-85bc-4315341c6da0" />
 
 
-//////////////////////////////////////////////////////////////////// PlayerController.h
-
+PlayerController.h
+================================
 public:
 	// Make it replicated
 	// Set replicated rule
@@ -16,11 +16,11 @@ public:
 	bool bIsCarryingObjective;
 
 
-////////////////////////////////////////////////////////////////////////////// END ZONE
---------------------------------------------------------------------------------------
+ END ZONE
+=======================
 
 .h
-----
+--------
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
 #include "ThirdPersonMPEZone.generated.h"
@@ -59,7 +59,8 @@ public:
 };
 
 .cpp
----
+----------------------
+
 #include "Components/BoxComponent.h"
 #include "ThirdPersonMPEZone.h"
 #include "ThirdPersonMPCharacter.h"
@@ -149,8 +150,8 @@ void AThirdPersonMPEZone::HandleOverlap(UPrimitiveComponent* OverlappedComponent
 
 }
 
-////////////////////////////////////////////////////////// GAME MODE 
---------------------------------------------------------------------
+GAME MODE 
+=================================
 
 
 .h
@@ -298,8 +299,8 @@ void AThirdPersonMPGameMode::CompleteMission(APawn* InstigatorPawn){
 }
 
 
-/////////////////////////////////////////////////////////////////////// GAME STATE 
-
+GAME STATE 
+=====================================
 
 .h
 -------------------------------------
@@ -371,8 +372,8 @@ void AThirdPersonMPGameState::MultiCastOnMissionComplete_Implementation(APawn* I
 	}
 }
 
-///////////////////////////////////////////////////////////// PLAYER CONNTROLLER
-
+ PLAYER CONNTROLLER
+==============================
 
 .h
 -----------------------------------
@@ -430,31 +431,38 @@ public:
 #include "ThirdPersonMPPlayerController.h"
 
 
-/////////////////////////////////////////////////////////////////////// Blue Prints
+Blue Prints
+=======================
 
 // BP_PLayerController
+========================
 <img width="1022" height="417" alt="image" src="https://github.com/user-attachments/assets/7c1ee33a-76d8-4dd6-8d08-69ac3f220dfd" />
 
 // BP_HUD
+==================
 <img width="1145" height="626" alt="image" src="https://github.com/user-attachments/assets/06e2de44-8ace-4b72-a458-3db62d680807" />
 
 //Player Widget
----------------
+==================
 // Designer
 <img width="897" height="591" alt="image" src="https://github.com/user-attachments/assets/1b888836-d866-4902-a003-3bf787b6b115" />
 
 // Objective Text Binding Graph
+----------------------
 <img width="1799" height="1000" alt="image" src="https://github.com/user-attachments/assets/f4e83055-5715-4be0-9b6d-f8141c99cc24" />
 
 // Player Health Binding Graph
+-----------------------
 <img width="2140" height="871" alt="image" src="https://github.com/user-attachments/assets/6c7c2f50-4f9e-413c-bbd3-c3b384e57712" />
 
 // MIssion COmplete Widget
---------------------------
+======================
 // Designer
+---------------
 <img width="1277" height="669" alt="image" src="https://github.com/user-attachments/assets/3e0a4c52-bbd3-447b-b975-d8ede9b58bc9" />
 
 // MIssion success Text Graph
+--------------------------------
 
 <img width="2139" height="887" alt="image" src="https://github.com/user-attachments/assets/0d46534c-dd29-4dba-853f-9a8f996c51b5" />
 
