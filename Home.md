@@ -9,7 +9,7 @@ Flow
 
 PlayerController.h
 ================================
-public:
+        public:
 	// Make it replicated
 	// Set replicated rule
 	UPROPERTY(Replicated, BlueprintReadOnly, Category = "Gameplay");
