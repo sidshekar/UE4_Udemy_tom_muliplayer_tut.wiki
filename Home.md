@@ -434,6 +434,17 @@ GAME STATE
 Blue Prints
 =======================
 
+// MIssion COmplete Widget
+======================
+// Designer
+---------------
+<img width="1277" height="669" alt="image" src="https://github.com/user-attachments/assets/3e0a4c52-bbd3-447b-b975-d8ede9b58bc9" />
+
+// MIssion success Text Graph
+--------------------------------
+<img width="2139" height="887" alt="image" src="https://github.com/user-attachments/assets/0d46534c-dd29-4dba-853f-9a8f996c51b5" />
+
+
 // BP_PLayerController
 ========================
 <img width="1022" height="417" alt="image" src="https://github.com/user-attachments/assets/7c1ee33a-76d8-4dd6-8d08-69ac3f220dfd" />
@@ -441,6 +452,7 @@ Blue Prints
 // BP_HUD
 ==================
 <img width="1145" height="626" alt="image" src="https://github.com/user-attachments/assets/06e2de44-8ace-4b72-a458-3db62d680807" />
+
 
 //Player Widget
 ==================
@@ -455,16 +467,7 @@ Blue Prints
 -----------------------
 <img width="2140" height="871" alt="image" src="https://github.com/user-attachments/assets/6c7c2f50-4f9e-413c-bbd3-c3b384e57712" />
 
-// MIssion COmplete Widget
-======================
-// Designer
----------------
-<img width="1277" height="669" alt="image" src="https://github.com/user-attachments/assets/3e0a4c52-bbd3-447b-b975-d8ede9b58bc9" />
 
-// MIssion success Text Graph
---------------------------------
-
-<img width="2139" height="887" alt="image" src="https://github.com/user-attachments/assets/0d46534c-dd29-4dba-853f-9a8f996c51b5" />
 
 
 
