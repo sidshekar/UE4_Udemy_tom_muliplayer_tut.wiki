@@ -21,20 +21,20 @@ PlayerController.h
 
 .h
 --------
-#include "CoreMinimal.h"
-#include "GameFramework/Actor.h"
-#include "ThirdPersonMPEZone.generated.h"
+        #include "CoreMinimal.h"
+        #include "GameFramework/Actor.h"
+        #include "ThirdPersonMPEZone.generated.h"
 
-UCLASS()
-class THIRDPERSONMP_API AThirdPersonMPEZone : public AActor
-{
+        UCLASS()
+        class THIRDPERSONMP_API AThirdPersonMPEZone : public AActor {
+
 	GENERATED_BODY()
 	
-public:	
+        public:	
 	// Sets default values for this actor's properties
 	AThirdPersonMPEZone();
 
-protected:
+        protected:
 	// Called when the game starts or when spawned
 	virtual void BeginPlay() override;
 
@@ -49,7 +49,7 @@ protected:
 		bool bFromSeep,
 		const FHitResult& SweepResult);
 
-public:	
+        public:	
 	// Called every frame
 	virtual void Tick(float DeltaTime) override;
 
