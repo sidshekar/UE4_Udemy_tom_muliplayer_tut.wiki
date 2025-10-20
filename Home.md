@@ -7,13 +7,31 @@ Flow
 <img width="1695" height="1271" alt="image" src="https://github.com/user-attachments/assets/13939283-894f-472b-85bc-4315341c6da0" />
 
 
-PlayerController.h
-================================
+FPSCharacter
+====================
+
+.h
+-------------------------------------------
         public:
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Replicated)
+	float CurrentHealth;
+
 	// Make it replicated
 	// Set replicated rule
 	UPROPERTY(Replicated, BlueprintReadOnly, Category = "Gameplay");
 	bool bIsCarryingObjective;
+
+
+.cpp
+------------------------------------------------------
+     void AFPSCharacter::GetLifetimeReplicatedProps(TArray<FLifetimeProperty>& OutLifetimeProps) const {
+
+	     Super::GetLifetimeReplicatedProps(OutLifetimeProps);
+
+	     DOREPLIFETIME(AFPSCharacter, CurrentHealth);
+	     DOREPLIFETIME(AFPSCharacter, bIsCarryingObjective);
+
+     }
 
 
  END ZONE
@@ -468,7 +486,9 @@ Blue Prints
 <img width="2140" height="871" alt="image" src="https://github.com/user-attachments/assets/6c7c2f50-4f9e-413c-bbd3-c3b384e57712" />
 
 
+// WorldSettings->Gamemode
+-----------------------------
 
-
+<img width="384" height="400" alt="image" src="https://github.com/user-attachments/assets/2ba5e526-8a7a-412d-8adf-41aca187c330" />
 
 
